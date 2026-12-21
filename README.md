@@ -1,105 +1,113 @@
 <div align="center">
 
-<!-- Animated Waving Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:334155&height=210&section=header&text=BALUS%20BROWSER&fontSize=64&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Focus%20•%20Privacy%20•%20Calm%20Browsing&descAlignY=60&descSize=18" width="100%" alt="Balus Browser Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A7F3D0,17:86EFAC,33:4ADE80,50:7DD3FC,67:38BDF8,83:60A5FA,100:93C5FD&height=220&section=header&text=Balus%20Browser&fontSize=64&fontColor=0F172A&animation=twinkling&fontAlignY=38&desc=Focus%20%E2%80%A2%20Privacy%20%E2%80%A2%20Calm%20Browsing&descAlignY=62&descSize=20&descColor=0F172A" width="100%" alt="Balus Browser" />
 
-<!-- Animated Typing Subtitle -->
 <a href="https://thebalus.web.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=94A3B8&center=true&vCenter=true&width=600&lines=Custom+Lightweight+Windows+Browser;Version+2.1+—+Built+for+Focus+%26+Privacy;Local-Only+Dusk+Mode+%E2%80%A2+Grouped+Worktabs;Ambient+Soundscapes+%E2%80%A2+Offline+Mini-Game" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&repeat=true&width=720&height=50&lines=%F0%9F%8C%99+A+calmer+web%2C+built+for+Windows;%E2%9A%A1+Lightweight.+Private.+Distraction-free.;%F0%9F%97%82%EF%B8%8F+Grouped+Worktabs+for+every+mood+of+work;%F0%9F%8E%A7+Ambient+Soundscapes+to+lock+into+focus;%F0%9F%8E%AE+Offline+Mini-Game+when+the+internet+drops;%F0%9F%94%92+Local-Only+Dusk+Mode+%E2%80%94+no+cloud%2C+no+telemetry" alt="Typing animation" />
 </a>
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Version-2.1-4ADE80?style=for-the-badge" alt="Version" />
+<img src="https://img.shields.io/badge/Platform-Windows-60A5FA?style=for-the-badge&logo=windows11&logoColor=white" alt="Platform" />
+<img src="https://img.shields.io/badge/License-Closed%20Source-93C5FD?style=for-the-badge&labelColor=0F172A" alt="License" />
+<img src="https://img.shields.io/badge/Status-Active-86EFAC?style=for-the-badge&labelColor=0F172A" alt="Status" />
 <br/>
+<img src="https://img.shields.io/badge/Privacy-Local%20Only-7DD3FC?style=flat-square" alt="Privacy" />
+<img src="https://img.shields.io/badge/Telemetry-None-38BDF8?style=flat-square" alt="Telemetry" />
 
-<!-- Animated / Clean Badges -->
-![Version](https://img.shields.io/badge/Version-2.1-38BDF8?style=for-the-badge&logo=windows&logoColor=white)
-![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows11&logoColor=white)
-![License](https://img.shields.io/badge/License-Closed%20Source-EF4444?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-22C55E?style=for-the-badge)
+<br/><br/>
 
-<br/>
-
-[**🌐 Visit Website**](https://thebalus.web.app) &nbsp;&bull;&nbsp; [**📦 Download v2.1**](../../releases) &nbsp;&bull;&nbsp; [**🐞 Report a Bug**](../../issues/new?template=bug_report.md) &nbsp;&bull;&nbsp; [**💡 Request a Feature**](../../issues/new?template=feature_request.md)
+<a href="https://thebalus.web.app"><img src="https://img.shields.io/badge/Visit%20Website-0F172A?style=for-the-badge&labelColor=1E3A8A" alt="Website" /></a>
+<a href="../../releases"><img src="https://img.shields.io/badge/Download%20v2.1-4ADE80?style=for-the-badge&labelColor=166534" alt="Download" /></a>
+<a href="../../issues/new?template=bug_report.md"><img src="https://img.shields.io/badge/Report%20a%20Bug-60A5FA?style=for-the-badge&labelColor=1E40AF" alt="Bug" /></a>
+<a href="../../issues/new?template=feature_request.md"><img src="https://img.shields.io/badge/Request%20a%20Feature-86EFAC?style=for-the-badge&labelColor=15803D" alt="Feature" /></a>
 
 </div>
 
 ---
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="divider" />
+## What is Balus?
 
-## ✨ What is Balus?
+**Balus** is a custom, lightweight Windows desktop browser built for people who want a calmer, distraction-free web experience without giving up privacy or performance.
 
-**Balus** is a custom, lightweight Windows desktop browser engineered for people who want a calmer, distraction-free web experience without sacrificing privacy or performance.
-
-> **Note:** Balus is **closed-source (proprietary) software**. This repository serves as the official hub for public releases, documentation, bug reports, feature requests, and community contributions.
-
----
-
-## 🚀 Features
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌙 Dusk Mode (Local-Only Privacy)</h3>
-      <p>Keep your browsing sessions strictly on your device. Dusk Mode is designed with a local-only privacy architecture that doesn't rely on cloud syncing or remote telemetry.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗂️ Grouped Worktabs</h3>
-      <p>Organize clutter into focused, collapsible workspace groups so you can switch smoothly between studying, coding, research, and everyday browsing.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎧 Ambient Soundscapes</h3>
-      <p>Built-in background audio right inside the browser — designed to help you lock into deep focus without needing extra tabs or streaming apps.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✒️ Custom Typography</h3>
-      <p>Crafted with custom <code>BalusSans</code> and <code>BalusSerif</code> typefaces for cleaner hierarchy and comfortable long-form reading.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎮 Built-In Offline Mini-Game</h3>
-      <p>When your internet drops, Balus keeps you entertained with a lightweight, built-in offline mini-game ready to launch instantly.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Lightweight & Fast</h3>
-      <p>Optimized to run smoothly on Windows desktops and everyday hardware without bloated background services eating up RAM.</p>
-    </td>
-  </tr>
-</table>
+> [!NOTE]
+> Balus is **closed-source (proprietary) software**. This repository is the official hub for public releases, documentation, bug reports, feature requests, and community contributions.
 
 ---
 
-## 📥 Download & Get Started
+## Features
 
-1. Head over to the [**Releases**](../../releases) tab (or visit [**thebalus.web.app**](https://thebalus.web.app)).
-2. Download the latest **Balus v2.1** Windows installer.
-3. Run the installer, launch Balus, and set up your first Worktab group and Dusk Mode preference.
-
----
-
-## 🤝 How to Contribute
-
-Even though the source code is private, your feedback directly shapes future updates of Balus:
-
-| Contribution Type | How to Help |
+| Feature | Description |
 | :--- | :--- |
-| **🐞 Bug Reports** | Open an issue using the [Bug Report template](.github/ISSUE_TEMPLATE/bug_report.md) with your Windows & Balus version. |
-| **💡 Feature Requests** | Suggest new soundscapes, shortcuts, or tab ideas via the [Feature Request template](.github/ISSUE_TEMPLATE/feature_request.md). |
-| **🧪 Beta Testing** | Test pre-release builds from the Releases tab and share RAM/speed feedback. |
-| **📝 Docs & Fixes** | Spot a typo in this README or docs? Submit a PR for markdown edits! |
-| **🔒 Security Reports** | Found a vulnerability? See [SECURITY.md](SECURITY.md) to report it privately. |
-
-Read the full guidelines in [CONTRIBUTING.md](CONTRIBUTING.md).
+| 🌙 **Dusk Mode** | Local-only privacy. Sessions stay on your device, with no cloud sync and no remote telemetry. |
+| 🗂️ **Grouped Worktabs** | Organize tabs into collapsible workspace groups for studying, coding, research, or everyday browsing. |
+| 🎧 **Ambient Soundscapes** | Built-in background audio to help you focus without extra tabs or streaming apps. |
+| ✒️ **Custom Typography** | Uses the custom `BalusSans` and `BalusSerif` typefaces for clean hierarchy and comfortable long-form reading. |
+| 🎮 **Offline Mini-Game** | A lightweight mini-game launches instantly when your internet drops. |
+| ⚡ **Lightweight & Fast** | Optimized for everyday Windows hardware, with no bloated background services. |
 
 ---
 
-## 📜 License & Copyright
+## Why Balus?
+
+| 🧘 Calm | 🔐 Private | 🪶 Light |
+| :---: | :---: | :---: |
+| Distraction-free by design | Local-only, zero telemetry | Fast on everyday hardware |
+
+---
+
+## Download & Get Started
+
+1. Open the [Releases](../../releases) tab or visit [thebalus.web.app](https://thebalus.web.app).
+2. Download the Balus v2.1 Windows installer.
+3. Install and launch Balus, create your first Worktab group, and choose your Dusk Mode preference.
+
+<div align="center">
+
+<a href="../../releases"><img src="https://img.shields.io/badge/Get%20Balus%20v2.1%20for%20Windows-4ADE80?style=for-the-badge&logo=windows&logoColor=white&labelColor=0F172A" alt="Download Balus" /></a>
+
+</div>
+
+---
+
+## How to Contribute
+
+Even though the source code is private, your feedback directly shapes future updates.
+
+| Contribution | How to Help |
+| :--- | :--- |
+| 🐞 **Bug Reports** | Open an issue using the [Bug Report template](.github/ISSUE_TEMPLATE/bug_report.md). Include your Windows and Balus versions. |
+| 💡 **Feature Requests** | Suggest soundscapes, shortcuts, or tab ideas using the [Feature Request template](.github/ISSUE_TEMPLATE/feature_request.md). |
+| 🧪 **Beta Testing** | Try pre-release builds from the Releases tab and share RAM and speed feedback. |
+| 📝 **Docs & Fixes** | Found a typo in this README or the docs? Submit a pull request for Markdown edits. |
+| 🔒 **Security Reports** | Found a vulnerability? See [SECURITY.md](SECURITY.md) to report it privately. |
+
+<details>
+<summary><b>Read the contribution guidelines</b></summary>
+
+<br/>
+
+Full details are in [CONTRIBUTING.md](CONTRIBUTING.md). Please be kind, be specific, and include steps to reproduce whenever you report an issue.
+
+</details>
+
+---
+
+## License & Copyright
 
 **Copyright © 2026 Viyan Solanki. All Rights Reserved.**
 
 Balus Browser, its binaries, branding, and custom fonts (`BalusSans`, `BalusSerif`) are proprietary. See [LICENSE](LICENSE) for full terms.
 
-<!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:334155&height=100&section=footer" width="100%" alt="Footer Wave" />
+<div align="center">
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1500&color=7DD3FC&center=true&vCenter=true&width=520&lines=Browse+calmly.+Stay+focused.;Thanks+for+using+Balus+%F0%9F%8C%99" alt="Footer typing" />
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:93C5FD,17:60A5FA,33:38BDF8,50:7DD3FC,67:4ADE80,83:86EFAC,100:A7F3D0&height=120&section=footer&animation=twinkling" width="100%" alt="Footer wave" />
+
+</div>
